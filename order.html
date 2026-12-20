@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBite - Place Order</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <table width="100%" border="0" cellpadding="16" cellspacing="0">
+    <tr>
+      <!-- Left Sidebar -->
+      <td width="20%" valign="top" bgcolor="#f5f5f5">
+        <aside>
+          <img src="images/logo.svg" alt="CampusBite Logo" width="48" height="48">
+          <h2>CampusBite</h2>
+          <p><small>The VNRVJIET Campus Canteen</small></p>
+
+          <hr>
+
+          <nav>
+            <p><a href="index.html">Home</a></p>
+            <p><a href="menu.html">Menu</a></p>
+            <p><strong>&#9656; <a href="order.html">Place Order</a></strong></p>
+          </nav>
+
+          <hr>
+
+          <footer>
+            <small>
+              College Website:<br>
+              <a href="https://vnrvjiet.ac.in" target="_blank" rel="noopener noreferrer">vnrvjiet.ac.in</a>
+              <br><br>
+              &copy; CampusBite
+            </small>
+          </footer>
+        </aside>
+      </td>
+
+      <!-- Main Workspace -->
+      <td width="80%" valign="top">
+        <main>
+          <h1>Place Your Canteen Order</h1>
+          <p>Choose your food and preferred pickup time.</p>
+          <p><em>* indicates a required field.</em></p>
+
+          <hr>
+
+          <form action="#" method="post">
+            <table width="100%" border="0" cellpadding="8" cellspacing="0">
+              <tr>
+                <!-- Left Column: Student Details + Special Instructions -->
+                <td width="45%" valign="top">
+                  <fieldset>
+                    <legend><strong>Student Details</strong></legend>
+                    <p>
+                      <label for="student-name">Student Name *</label><br>
+                      <input type="text" id="student-name" name="student_name" placeholder="Enter your name" required>
+                    </p>
+                    <p>
+                      <label for="department">Department</label><br>
+                      <select id="department" name="department">
+                        <option value="" selected>Select Department</option>
+                        <option value="CSE">CSE</option>
+                        <option value="IT">IT</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                        <option value="Mechanical">Mechanical</option>
+                        <option value="Civil">Civil</option>
+                      </select>
+                    </p>
+                    <p>
+                      <label for="year">Year</label><br>
+                      <select id="year" name="year">
+                        <option value="First Year">First Year</option>
+                        <option value="Second Year" selected>Second Year</option>
+                        <option value="Third Year">Third Year</option>
+                        <option value="Fourth Year">Fourth Year</option>
+                      </select>
+                    </p>
+                  </fieldset>
+
+                  <br>
+
+                  <fieldset>
+                    <legend><strong>Special Instructions</strong></legend>
+                    <p>
+                      <label for="notes">Additional Notes</label><br>
+                      <textarea id="notes" name="notes" rows="4" cols="30" placeholder="Any special instructions?"></textarea>
+                    </p>
+                  </fieldset>
+                </td>
+
+                <!-- Right Column: Order Details -->
+                <td width="55%" valign="top">
+                  <fieldset>
+                    <legend><strong>Order Details</strong></legend>
+                    <p>
+                      <label for="food-item">Food Item *</label><br>
+                      <select id="food-item" name="food_item" required>
+                        <option value="" selected>Select Food Item</option>
+                        <optgroup label="Main Meals">
+                          <option value="Veg Meal">Veg Meal (&#8377;80)</option>
+                          <option value="Hyderabadi Biryani">Hyderabadi Biryani (&#8377;120)</option>
+                          <option value="Paneer Rice Bowl">Paneer Rice Bowl (&#8377;110)</option>
+                        </optgroup>
+                        <optgroup label="Snacks">
+                          <option value="Veg Sandwich">Veg Sandwich (&#8377;50)</option>
+                          <option value="Chicken Burger">Chicken Burger (&#8377;90)</option>
+                          <option value="French Fries">French Fries (&#8377;60)</option>
+                        </optgroup>
+                        <optgroup label="Beverages">
+                          <option value="Filter Coffee">Filter Coffee (&#8377;20)</option>
+                          <option value="Cold Coffee">Cold Coffee (&#8377;40)</option>
+                          <option value="Fresh Lime Soda">Fresh Lime Soda (&#8377;30)</option>
+                        </optgroup>
+                        <optgroup label="Combo Offer">
+                          <option value="Today's Combo Offer">Chicken Burger + Fries + Lime Soda (&#8377;150)</option>
+                        </optgroup>
+                      </select>
+                    </p>
+                    <p>
+                      <label for="quantity">Quantity *</label><br>
+                      <input type="number" id="quantity" name="quantity" value="1" min="1" required>
+                    </p>
+                    <p>
+                      <label for="pickup-date">Pickup Date *</label><br>
+                      <input type="date" id="pickup-date" name="pickup_date" required>
+                    </p>
+                    <p>
+                      <label for="pickup-time">Pickup Time *</label><br>
+                      <input type="time" id="pickup-time" name="pickup_time" required>
+                    </p>
+                    <p>
+                      Pickup Preference<br>
+                      <input type="radio" id="dine-in" name="pickup_preference" value="Dine-in" checked>
+                      <label for="dine-in">Dine-in</label>
+                      &nbsp;&nbsp;
+                      <input type="radio" id="takeaway" name="pickup_preference" value="Takeaway">
+                      <label for="takeaway">Takeaway</label>
+                    </p>
+                    <p>
+                      Additional Preferences<br>
+                      <input type="checkbox" id="less-spicy" name="preferences" value="Less Spicy">
+                      <label for="less-spicy">Less Spicy</label><br>
+                      <input type="checkbox" id="no-onion" name="preferences" value="No Onion">
+                      <label for="no-onion">No Onion</label><br>
+                      <input type="checkbox" id="include-cutlery" name="preferences" value="Include Cutlery">
+                      <label for="include-cutlery">Include Cutlery</label>
+                    </p>
+                  </fieldset>
+                </td>
+              </tr>
+            </table>
+
+            <p>
+              <button type="submit">Submit Order</button>
+              &nbsp;
+              <button type="reset">Reset</button>
+              &nbsp;&nbsp;|&nbsp;&nbsp;
+              <a href="menu.html">Back to Menu</a>
+            </p>
+          </form>
+        </main>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

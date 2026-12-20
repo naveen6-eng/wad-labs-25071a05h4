@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CampusBite Chef Hat Logo">
+  <path d="M18 44h28v10H18z" fill="#ffffff" stroke="#1b2a4a" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M18 44c-6 0-11-4.5-11-10.5S11.5 23 17.5 23c1.2 0 2.4.2 3.5.6C23 17.5 27.2 14 32 14s9 3.5 11 9.6c1.1-.4 2.3-.6 3.5-.6C52.5 23 57 27.5 57 33.5S52 44 46 44H18z" fill="#ffffff" stroke="#1b2a4a" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="20" y1="49" x2="44" y2="49" stroke="#e66c1f" stroke-width="3" stroke-linecap="round"/>
+</svg>
